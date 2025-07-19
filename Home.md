@@ -41,4 +41,4 @@ These sections provide a deep dive into every aspect of the project, from high-l
 
 For a quick reference on how to configure the application, see the complete table of all supported environment variables.
 
-* **[Environment Variable Reference](./Configuration-Reference.md)**
+* **[Environment Variable Reference](./Environment-Variables)**
