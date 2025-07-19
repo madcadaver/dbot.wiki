@@ -43,7 +43,7 @@ This section defines the endpoints and models for all external AI services.
 | `LOCALAI_2_URL` | The URL for a secondary LocalAI instance (for offloading tasks). | *none* | No |
 | `LOCALAI_2_API_KEY` | The API key for the secondary LocalAI instance. | *none* | No |
 | `EMBEDDINGS_2_MODEL` | The embeddings model to use on the secondary instance. | `all-MiniLM-L6-v2` | No |
-| `SEARXNG_URL` | The URL for your self-hosted SearXNG search engine instance. | `http://10.0.1.201:8686` | No |
+| `SEARXNG_URL` | The URL for your self-hosted SearXNG search engine instance. | `http://unraid:8686` | No |
 | `TINYGEN_API_URL` | The URL for the external TinyGen service API. | *none* | No |
 | `TOKENIZER_MODEL_PATH` | The local path to the SentencePiece tokenizer model file. | `models/tokenizer.model` | No |
 
